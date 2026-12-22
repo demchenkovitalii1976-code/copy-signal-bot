@@ -1,0 +1,150 @@
+{
+ "position_usd": 50,
+ "fee_pct_per_side": 0.05,
+ "poll_seconds": 5,
+ "max_drift_pct": 1.0,
+ "mute_after_trades": 25,
+ "traders": [
+  {
+   "address": "0x6f2411cef3d22ef3291ef281c84891bfec207222",
+   "name": "Фокс",
+   "profile": {
+    "n": 241,
+    "win": 39,
+    "med_win": 1.78,
+    "med_loss": -0.92,
+    "hold_min": 258,
+    "dd_month": 12,
+    "size_med": 7503,
+    "stop_pct": 12,
+    "note": "торгує рідко",
+    "coins": {
+     "ZEC": {
+      "n": 23,
+      "win": 30,
+      "avg": -0.56
+     },
+     "BTC": {
+      "n": 117,
+      "win": 42,
+      "avg": 0.57
+     },
+     "ENA": {
+      "n": 6,
+      "win": 33,
+      "avg": -0.6
+     },
+     "STRK": {
+      "n": 5,
+      "win": 20,
+      "avg": 1.48
+     },
+     "HYPE": {
+      "n": 13,
+      "win": 54,
+      "avg": 0.78
+     },
+     "PUMP": {
+      "n": 5,
+      "win": 60,
+      "avg": 2.9
+     },
+     "ETH": {
+      "n": 9,
+      "win": 33,
+      "avg": -0.37
+     },
+     "PAXG": {
+      "n": 8,
+      "win": 25,
+      "avg": -1.17
+     }
+    }
+   }
+  },
+  {
+   "address": "0x7491180d3e43719bd8a53cdfbef27a1527a1d90f",
+   "name": "Індіго",
+   "profile": {
+    "n": 50,
+    "win": 54,
+    "med_win": 1.09,
+    "med_loss": -0.91,
+    "hold_min": 436,
+    "dd_month": 21,
+    "size_med": 298973,
+    "stop_pct": 12,
+    "note": "майже завжди лонг; часто докуповує у збиток",
+    "coins": {
+     "BTC": {
+      "n": 19,
+      "win": 42,
+      "avg": -0.03
+     },
+     "ZEC": {
+      "n": 13,
+      "win": 69,
+      "avg": 2.28
+     },
+     "ETH": {
+      "n": 5,
+      "win": 40,
+      "avg": 2.26
+     },
+     "SOL": {
+      "n": 5,
+      "win": 60,
+      "avg": 1.05
+     }
+    }
+   }
+  },
+  {
+   "address": "0x300bd559cd7c8653ebd7fb3aa82e309a227b060f",
+   "name": "Кіло",
+   "profile": {
+    "n": 222,
+    "win": 74,
+    "med_win": 0.76,
+    "med_loss": -1.32,
+    "hold_min": 1005,
+    "dd_month": 37,
+    "size_med": 46217,
+    "stop_pct": 12,
+    "note": "рахунок колись падав на 98%",
+    "coins": {
+     "BTC": {
+      "n": 80,
+      "win": 76,
+      "avg": 1.17
+     },
+     "ETH": {
+      "n": 66,
+      "win": 77,
+      "avg": 0.81
+     },
+     "SOL": {
+      "n": 43,
+      "win": 77,
+      "avg": -0.18
+     },
+     "XRP": {
+      "n": 5,
+      "win": 60,
+      "avg": 3.47
+     },
+     "TAO": {
+      "n": 9,
+      "win": 67,
+      "avg": -2.78
+     },
+     "HYPE": {
+      "n": 13,
+      "win": 54,
+      "avg": 4.01
+     }
+    }
+   }
+  }
+ ]
+}
